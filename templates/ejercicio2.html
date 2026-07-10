@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Ejercicio 2</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+
+<body>
+
+<h2>Nombre más largo</h2>
+
+<form method="POST">
+
+    Nombre 1<br>
+    <input type="text" name="nombre1" required><br><br>
+
+    Nombre 2<br>
+    <input type="text" name="nombre2" required><br><br>
+
+    Nombre 3<br>
+    <input type="text" name="nombre3" required><br><br>
+
+    <button>Enviar</button>
+
+</form>
+
+<br>
+
+<a href="/">Volver</a>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Resultado</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+
+<body>
+
+{% if tipo=="ejercicio1" %}
+
+<h2>Resultado</h2>
+
+<p>Promedio: {{ promedio }}</p>
+
+<p>Estado: {{ estado }}</p>
+
+{% endif %}
+
+{% if tipo=="ejercicio2" %}
+
+<h2>Resultado</h2>
+
+<p>Nombre con mayor cantidad de caracteres:</p>
+
+<h3>{{ nombre }}</h3>
+
+<p>Cantidad de caracteres: {{ cantidad }}</p>
+
+{% endif %}
+
+<br>
+
+<a href="/">Volver al inicio</a>
+
+</body>
+</html>
